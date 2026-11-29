@@ -7,3 +7,6 @@ pdfplumber
 sqlalchemy
 requests
 nltk 
+
+pypdf==7.2.0
+python-docx==1.2.0
